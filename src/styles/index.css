@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+@layer base{html{scroll-behavior:smooth}body{@apply bg-ivory text-ink font-sans font-light leading-relaxed}
+h1,h2,h3{@apply font-serif font-normal leading-tight}:focus-visible{outline:2px solid #B49A70;outline-offset:3px}}
+@layer components{.wrap{@apply mx-auto max-w-7xl px-5 md:px-10}.sec{@apply wrap py-20 md:py-32}
+.h2{@apply text-4xl md:text-6xl mb-10}.field{@apply w-full border-b border-ink/30 bg-transparent py-3 focus:border-gold}}
