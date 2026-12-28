@@ -1,5 +1,4 @@
 import {useState} from 'react';
-import {Instagram} from 'lucide-react';
 import {Button,CTA,Photo,ProjectCard,Reveal,useMeta} from '../components/ui';
 import {img,projects,services} from '../data/content';
 import {config} from '../data/config';
@@ -26,7 +25,6 @@ export default function Home(){
     <section className="sec"><h2 className="h2">Why choose Diamond Hues</h2><div className="grid gap-10 md:grid-cols-3">{[['Design and execution','One team carries your idea from drawing to finished room.'],['Planned around you','Layouts and materials follow your routine and budget.'],['Seen before built','Plans and 3D views help you decide with confidence.']].map(([t,d])=><div key={t} className="border-t border-gold pt-6"><h3 className="mb-3 text-2xl">{t}</h3><p>{d}</p></div>)}</div></section>
     <section className="sec pt-0"><h2 className="h2">Before and after</h2><Compare/></section>
     <section className="bg-beige/40"><div className="sec"><h2 className="h2">Client words</h2><div className="grid gap-8 md:grid-cols-3">{[1,2,3].map(n=><blockquote key={n} className="border border-dashed border-ink/40 p-8">[Placeholder: genuine review from client {n}]</blockquote>)}</div></div></section>
-    <section className="sec"><h2 className="h2">On Instagram</h2><div className="grid grid-cols-2 gap-2 md:grid-cols-4">{['kitchen','bedroom','tv','villa'].map(k=><a key={k} href={config.instagram||'#instagram'} id={k==='kitchen'?'instagram':undefined} className="group relative" aria-label="Instagram post placeholder"><Photo src={img[k]} alt="Interior inspiration" className="aspect-square"/><Instagram className="absolute bottom-3 right-3 text-white"/></a>)}</div></section>
     <CTA/>
   </>;
 }
